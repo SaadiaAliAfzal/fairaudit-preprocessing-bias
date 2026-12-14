@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{The six long pipelines. All six run with LR on all five datasets. Reweighing in L5b and L6b, SMOTE in L6b and L8a and undersampling in L8b change the training data only; every fitted stage fits on the training data only.}
+\label{tab:long}
+\begin{tabular}{@{}llp{9.5cm}@{}}
+\toprule
+Name & Count & Order of stages\\
+\midrule
+L5a & 5 & cleaning, imputation, one-hot encoding, standard scaling, SelectKBest\\
+L5b & 5 & imputation, one-hot encoding, standard scaling, PCA, reweighing\\
+L6a & 6 & cleaning, imputation, feature engineering, one-hot encoding, standard scaling, SelectKBest\\
+L6b & 6 & cleaning, imputation, one-hot encoding, standard scaling, SMOTE, PCA\\
+L8a & 8 & cleaning, imputation, feature engineering, one-hot encoding, standard scaling, SMOTE, SelectKBest, PCA\\
+L8b & 8 & cleaning, imputation, feature engineering, one-hot encoding, min-max scaling, SVM selection, undersampling, reweighing\\
+\bottomrule
+\end{tabular}
+\end{table}

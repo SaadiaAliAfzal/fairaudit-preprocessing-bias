@@ -1,0 +1,2 @@
+dataset,rows_full,rows_used,positive_rate,privileged_share,sensitive,sha256,incomplete_rows
+compas,6172,6172,0.5448801036941024,0.34073233959818533,race,c451db85908b2f7fef1d83203bedf6b71ecda0d5af468d82ae62178f91d0cc7d,0

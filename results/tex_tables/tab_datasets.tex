@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Datasets. ``Used'' is the number of rows in the pipeline audits (we subsample Adult and Bank Marketing, stratified on label and group). ``Positive'' is the share of the favourable label, ``privileged'' is the share of the privileged group and ``incomplete'' is the share of rows with a missing value.}
+\label{tab:datasets}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}p{3.6cm}lp{4.2cm}rrrrr@{}}
+\toprule
+Dataset & Favourable label & Sensitive attribute & Rows & Used & Positive (\%) & Privileged (\%) & Incomplete (\%)\\
+\midrule
+Adult & Income $>$50k & sex (privileged: male; unprivileged: female) & 48\,842 & 10\,000 & 23.9 & 66.8 & 7.4\\
+Bank Marketing & Term deposit & age (privileged: $\geq 25$; unprivileged: $<25$) & 41\,188 & 10\,000 & 11.3 & 97.4 & 0.0\\
+Correctional Offender Management Profiling for Alternative Sanctions (COMPAS) & No recidivism in 2 years & race (privileged: Caucasian; unprivileged: African-American and others) & 6\,172 & 6\,172 & 54.5 & 34.1 & 0.0\\
+German Credit & Good credit & sex (privileged: male; unprivileged: female) & 1\,000 & 1\,000 & 70.0 & 69.0 & 0.0\\
+Titanic & Survived & sex (privileged: female; unprivileged: male) & 891 & 891 & 38.4 & 35.2 & 20.1\\
+\bottomrule
+\end{tabular}}
+\end{table}

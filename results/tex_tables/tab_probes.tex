@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering\small
+\caption{Planted-bias test with one other stage type next to the planted stage (four-stage pipeline: imputation, standard scaling, the planted stage and the stage type of the row, in the order stated by the column group; LR; 30 seeds per cell). The table gives the estimated PF(SPD) of the planted stage at $\beta=1.0$ and the percentage of seeds in which the planted stage has the strictly largest $|\mathrm{PF}^{\mathrm{SPD}}|$ of all stages at $\beta=0.5$ and $\beta=1.0$. The pipeline without the extra stage type gives PF(SPD) = $-$0.445 at $\beta=1.0$ and 100\,\% localisation. The localisation by $|\Delta\mathrm{CF}|$ is 100\,\% in every cell except the cells with PCA before the planted stage (20\,\% and 23\,\%).}
+\label{tab:probes}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Stage type before the planted stage} & \multicolumn{3}{c}{Stage type after the planted stage}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Stage type & PF(SPD) & PF (\%), $\beta=0.5$ & PF (\%), $\beta=1.0$ & PF(SPD) & PF (\%), $\beta=0.5$ & PF (\%), $\beta=1.0$\\
+\midrule
+Min-max scaling & $-$0.446 & 100 & 100 & $-$0.446 & 100 & 100\\
+SelectKBest & $-$0.445 & 100 & 100 & $-$0.445 & 100 & 100\\
+SVM selection & $-$0.445 & 100 & 100 & $-$0.444 & 100 & 100\\
+RFECV & $-$0.445 & 100 & 100 & $-$0.443 & 100 & 100\\
+Feature engineering & $-$0.445 & 100 & 100 & $-$0.441 & 100 & 100\\
+SMOTE & $-$0.443 & 100 & 100 & $-$0.444 & 100 & 100\\
+Undersampling & $-$0.443 & 100 & 100 & $-$0.443 & 100 & 100\\
+Reweighing & $-$0.445 & 100 & 100 & $-$0.445 & 100 & 100\\
+PCA & $-$0.118 & 23 & 17 & $-$0.445 & 100 & 100\\
+\bottomrule
+\end{tabular}}
+\end{table}

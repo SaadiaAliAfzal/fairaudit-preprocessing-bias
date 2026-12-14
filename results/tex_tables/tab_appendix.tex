@@ -1,0 +1,96 @@
+{\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}lllllrrlcr@{}}
+\caption{Full before and after comparison of the 79 stage instances in the short pipelines (Titanic included; 10 seeds). ``Full accuracy'' is the accuracy of the full pipeline and ``Ablated accuracy'' is the accuracy after replacing the stage. PF(SPD) is the change in the statistical-parity difference that the stage causes; ``significant'' means that the 95\,\% interval excludes zero; $\Delta E$ is the change in the number of misclassified test rows that the stage causes.}
+\label{tab:appendix}\\
+\toprule
+Dataset & Pipeline & Stage & Replacement & Classifier & Full accuracy (\%) & Ablated accuracy (\%) & PF(SPD) [95\,\% interval] & Significant & $\Delta E$\\
+\midrule
+\endfirsthead
+\toprule
+Dataset & Pipeline & Stage & Replacement & Classifier & Full accuracy (\%) & Ablated accuracy (\%) & PF(SPD) [95\,\% interval] & Significant & $\Delta E$\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Adult & AC-1 & label encoding & identity & RF & 84.8 & 84.8 & $-$0.000 [$-$0.001, 0.001] & no & 0\\
+Adult & AC-1 & standard scaling & identity & RF & 84.8 & 84.8 & 0.000 [$-$0.001, 0.002] & no & 0\\
+Adult & AC-10 & PCA & identity & DT & 66.1 & 80.5 & 0.146 [0.132, 0.161] & yes & 288\\
+Adult & AC-10 & standard scaling & identity & DT & 66.1 & 66.1 & $-$0.001 [$-$0.003, 0.002] & no & $-$0\\
+Adult & AC-10 & feature engineering & identity & DT & 66.1 & 66.1 & 0.000 [0.000, 0.000] & no & 0\\
+Adult & AC-2 & one-hot encoding & ordinal encoding & SVM & 82.9 & 83.1 & 0.012 [0.005, 0.018] & yes & 4\\
+Adult & AC-2 & min-max scaling & identity & SVM & 82.9 & 78.0 & $-$0.167 [$-$0.179, $-$0.156] & yes & $-$98\\
+Adult & AC-3 & listwise deletion & identity & GB & 85.6 & 85.8 & $-$0.000 [$-$0.005, 0.004] & no & 4\\
+Adult & AC-4 & PCA & identity & KNN & 71.5 & 80.7 & 0.165 [0.152, 0.178] & yes & 184\\
+Adult & AC-4 & standard scaling & identity & KNN & 71.5 & 71.5 & 0.000 [0.000, 0.000] & no & 0\\
+Adult & AC-5 & label encoding & identity & HGB & 86.0 & 86.0 & 0.000 [0.000, 0.000] & no & 0\\
+Adult & AC-6 & standard scaling & identity & DT & 80.0 & 79.9 & $-$0.001 [$-$0.002, 0.000] & no & $-$1\\
+Adult & AC-7 & imputation & constant fill & DT & 80.0 & 79.9 & $-$0.004 [$-$0.015, 0.008] & no & $-$2\\
+Adult & AC-8 & feature engineering & identity & DT & 80.1 & 79.9 & 0.003 [$-$0.010, 0.016] & no & $-$3\\
+Adult & AC-9 & standard scaling & identity & DT & 80.1 & 80.1 & $-$0.005 [$-$0.018, 0.009] & no & $-$1\\
+Adult & AC-9 & feature engineering & identity & DT & 80.1 & 80.0 & $-$0.001 [$-$0.014, 0.012] & no & $-$3\\
+Bank Marketing & BB-1 & label encoding & identity & HGB & 89.5 & 89.5 & 0.000 [0.000, 0.000] & no & 0\\
+Bank Marketing & BB-10 & SelectKBest & identity & LR & 90.0 & 90.1 & 0.001 [$-$0.011, 0.013] & no & 2\\
+Bank Marketing & BB-10 & standard scaling & identity & LR & 90.0 & 89.9 & 0.001 [$-$0.002, 0.004] & no & $-$2\\
+Bank Marketing & BB-2 & label encoding & identity & LR & 90.0 & 90.0 & 0.000 [$-$0.000, 0.001] & no & 0\\
+Bank Marketing & BB-2 & standard scaling & identity & LR & 90.0 & 90.0 & 0.003 [$-$0.003, 0.010] & no & $-$0\\
+Bank Marketing & BB-3 & standard scaling & identity & DT & 83.1 & 83.1 & $-$0.004 [$-$0.010, 0.002] & no & 0\\
+Bank Marketing & BB-4 & reweighing & identity & RF & 89.2 & 89.3 & $-$0.083 [$-$0.114, $-$0.053] & yes & 2\\
+Bank Marketing & BB-5 & feature engineering & identity & MLP & 82.9 & 89.1 & 0.089 [$-$0.028, 0.205] & no & 124\\
+Bank Marketing & BB-6 & PCA & identity & GB & 89.7 & 89.9 & $-$0.061 [$-$0.081, $-$0.042] & yes & 4\\
+Bank Marketing & BB-7 & SMOTE & identity & LR & 79.8 & 90.0 & 0.242 [0.207, 0.276] & yes & 203\\
+Bank Marketing & BB-8 & undersampling & identity & DT & 62.8 & 83.1 & 0.008 [$-$0.051, 0.067] & no & 406\\
+Bank Marketing & BB-9 & SelectKBest & identity & DT & 89.2 & 83.4 & $-$0.102 [$-$0.125, $-$0.080] & yes & $-$117\\
+Bank Marketing & BB-9 & standard scaling & identity & DT & 89.2 & 89.2 & 0.000 [$-$0.000, 0.001] & no & $-$1\\
+COMPAS & CR-1 & reweighing & identity & LR & 67.8 & 67.9 & 0.029 [0.023, 0.034] & yes & 0\\
+COMPAS & CR-10 & standard scaling & identity & LR & 68.0 & 68.0 & $-$0.003 [$-$0.006, 0.000] & no & 0\\
+COMPAS & CR-10 & feature engineering & identity & LR & 68.0 & 67.9 & 0.001 [$-$0.005, 0.006] & no & $-$3\\
+COMPAS & CR-2 & standard scaling & identity & DT & 60.1 & 60.1 & 0.002 [0.000, 0.003] & yes & 0\\
+COMPAS & CR-3 & feature engineering & identity & MLP & 67.9 & 68.2 & 0.010 [$-$0.010, 0.031] & no & 5\\
+COMPAS & CR-4 & PCA & identity & RF & 62.8 & 62.4 & $-$0.005 [$-$0.014, 0.005] & no & $-$9\\
+COMPAS & CR-5 & SMOTE & identity & GB & 68.1 & 68.5 & $-$0.014 [$-$0.024, $-$0.005] & yes & 6\\
+COMPAS & CR-6 & undersampling & identity & KNN & 63.0 & 63.5 & $-$0.000 [$-$0.018, 0.018] & no & 10\\
+COMPAS & CR-7 & label encoding & identity & SVM & 67.0 & 67.4 & $-$0.016 [$-$0.031, $-$0.002] & yes & 8\\
+COMPAS & CR-7 & standard scaling & identity & SVM & 67.0 & 65.9 & 0.046 [0.036, 0.056] & yes & $-$20\\
+COMPAS & CR-7 & feature engineering & identity & SVM & 67.0 & 67.2 & $-$0.028 [$-$0.044, $-$0.013] & yes & 3\\
+COMPAS & CR-8 & standard scaling & identity & NB & 62.7 & 62.7 & 0.000 [0.000, 0.000] & no & 0\\
+COMPAS & CR-9 & label encoding & identity & DT & 60.3 & 60.1 & 0.002 [$-$0.011, 0.015] & no & $-$3\\
+COMPAS & CR-9 & feature engineering & identity & DT & 60.3 & 60.1 & 0.001 [$-$0.011, 0.013] & no & $-$4\\
+German Credit & GC-1 & PCA & identity & RF & 60.8 & 71.6 & 0.036 [$-$0.011, 0.083] & no & 32\\
+German Credit & GC-1 & SelectKBest & identity & RF & 60.8 & 60.8 & 0.000 [0.000, 0.000] & no & 0\\
+German Credit & GC-10 & undersampling & identity & DT & 62.7 & 67.6 & $-$0.013 [$-$0.062, 0.037] & no & 15\\
+German Credit & GC-2 & SMOTE & identity & HGB & 74.9 & 74.9 & $-$0.005 [$-$0.022, 0.013] & no & 0\\
+German Credit & GC-2 & standard scaling & identity & HGB & 74.9 & 74.9 & 0.000 [0.000, 0.000] & no & 0\\
+German Credit & GC-3 & PCA & identity & HGB & 67.7 & 74.9 & 0.093 [0.046, 0.141] & yes & 22\\
+German Credit & GC-4 & label encoding & identity & HGB & 75.8 & 75.8 & 0.000 [0.000, 0.000] & no & 0\\
+German Credit & GC-4 & standard scaling & identity & HGB & 75.8 & 75.8 & 0.000 [0.000, 0.000] & no & 0\\
+German Credit & GC-5 & standard scaling & identity & MLP & 73.8 & 65.1 & $-$0.073 [$-$0.110, $-$0.036] & yes & $-$26\\
+German Credit & GC-6 & PCA & identity & RF & 60.8 & 76.6 & 0.076 [0.043, 0.109] & yes & 47\\
+German Credit & GC-6 & standard scaling & identity & RF & 60.8 & 60.8 & $-$0.000 [$-$0.002, 0.001] & no & $-$0\\
+German Credit & GC-6 & label encoding & identity & RF & 60.8 & 60.8 & 0.000 [0.000, 0.000] & no & 0\\
+German Credit & GC-7 & PCA & identity & LR & 70.9 & 73.3 & 0.006 [$-$0.024, 0.037] & no & 7\\
+German Credit & GC-7 & SelectKBest & identity & LR & 70.9 & 70.9 & 0.000 [0.000, 0.000] & no & 0\\
+German Credit & GC-8 & SVM selection & identity & DT & 67.8 & 67.2 & $-$0.009 [$-$0.088, 0.069] & no & $-$2\\
+German Credit & GC-8 & SMOTE & identity & DT & 67.8 & 68.2 & 0.010 [$-$0.043, 0.063] & no & 1\\
+German Credit & GC-9 & SMOTE & identity & DT & 67.2 & 68.0 & 0.001 [$-$0.038, 0.040] & no & 2\\
+Titanic & TT-1 & imputation & constant fill & HGB & 80.9 & 81.7 & 0.001 [$-$0.020, 0.023] & no & 2\\
+Titanic & TT-1 & feature engineering & identity & HGB & 80.9 & 82.3 & 0.020 [$-$0.006, 0.046] & no & 4\\
+Titanic & TT-1 & one-hot encoding & ordinal encoding & HGB & 80.9 & 81.2 & $-$0.006 [$-$0.020, 0.007] & no & 1\\
+Titanic & TT-10 & SMOTE & identity & DT & 78.1 & 78.2 & 0.011 [$-$0.024, 0.046] & no & 0\\
+Titanic & TT-11 & undersampling & identity & RF & 78.0 & 80.0 & $-$0.010 [$-$0.038, 0.018] & no & 5\\
+Titanic & TT-2 & imputation & constant fill & RF & 80.1 & 80.3 & $-$0.008 [$-$0.029, 0.013] & no & 0\\
+Titanic & TT-2 & feature engineering & identity & RF & 80.1 & 80.2 & 0.005 [$-$0.016, 0.025] & no & 0\\
+Titanic & TT-3 & feature engineering & identity & Bag & 80.5 & 81.1 & 0.001 [$-$0.018, 0.020] & no & 2\\
+Titanic & TT-3 & imputation & constant fill & Bag & 80.5 & 80.4 & 0.003 [$-$0.027, 0.033] & no & $-$0\\
+Titanic & TT-4 & feature engineering & identity & LR & 81.0 & 79.4 & $-$0.001 [$-$0.054, 0.053] & no & $-$4\\
+Titanic & TT-4 & imputation & constant fill & LR & 81.0 & 80.3 & 0.017 [$-$0.021, 0.056] & no & $-$2\\
+Titanic & TT-4 & RFECV & identity & LR & 81.0 & 81.1 & $-$0.030 [$-$0.073, 0.012] & no & 0\\
+Titanic & TT-5 & feature engineering & identity & GB & 81.7 & 81.4 & 0.012 [$-$0.007, 0.031] & no & $-$1\\
+Titanic & TT-6 & feature engineering & identity & HGB & 81.0 & 81.9 & 0.004 [$-$0.015, 0.024] & no & 2\\
+Titanic & TT-7 & standard scaling & identity & RF & 80.2 & 80.5 & $-$0.003 [$-$0.024, 0.019] & no & 1\\
+Titanic & TT-7 & label encoding & identity & RF & 80.2 & 80.2 & 0.000 [0.000, 0.000] & no & 0\\
+Titanic & TT-7 & feature engineering & identity & RF & 80.2 & 80.7 & 0.006 [$-$0.013, 0.025] & no & 1\\
+Titanic & TT-8 & feature engineering & identity & RF & 80.5 & 80.0 & 0.011 [$-$0.014, 0.036] & no & $-$1\\
+Titanic & TT-9 & reweighing & identity & SVM & 66.8 & 67.2 & 0.003 [$-$0.012, 0.018] & no & 1\\
+\end{longtable}
+}

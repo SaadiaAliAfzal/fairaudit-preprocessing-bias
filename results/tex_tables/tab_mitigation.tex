@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\small
+\caption{Missing-value mitigation on Adult (sensitive attribute: age; unprivileged: younger than 25), 20 seeds, complete test set of 9{,}769 rows. Accuracy is in per cent. ``Errors'' is the paired difference in the number of misclassified test rows to the listwise-deletion baseline, with a 95\,\% interval over seeds. ``$\Delta$ incomplete'' is the paired difference, in percentage points, of accuracy on test rows with a missing value (about 728 rows). SPD, EOD, AOD and ERD are the group metrics of the full pipeline; zero is parity, and a negative SPD, EOD or AOD means a disadvantage for the unprivileged group.}
+\label{tab:mitig}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Variant & Accuracy & Errors relative to baseline & $\Delta$ incomplete & SPD & EOD & AOD & ERD\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{HGB}}\\
+Listwise deletion (baseline) & 87.3 & - & - & $-$0.239 & $-$0.344 & $-$0.210 & 0.134\\
+Global mode imputation & 87.3 & $-$1 [$-$7, $+$5] & $+$0.0 & $-$0.237 & $-$0.323 & $-$0.199 & 0.124\\
+A: group-aware imputation & 87.2 & $+$3 [$-$2, $+$7] & $-$0.4 & $-$0.237 & $-$0.348 & $-$0.211 & 0.137\\
+A+J: with jitter & 87.2 & $+$2 [$-$3, $+$6] & $-$0.2 & $-$0.237 & $-$0.338 & $-$0.206 & 0.132\\
+W: IPW only & 82.4 & $+$472 [$+$430, $+$513] & $-$5.2 & $-$0.361 & $-$0.199 & $-$0.194 & 0.004\\
+A+W & 81.9 & $+$518 [$+$485, $+$552] & $-$5.9 & $-$0.363 & $-$0.168 & $-$0.181 & $-$0.013\\
+A+J+W & 82.0 & $+$511 [$+$470, $+$553] & $-$5.7 & $-$0.360 & $-$0.167 & $-$0.179 & $-$0.012\\
+\addlinespace
+\multicolumn{8}{@{}l}{\emph{LR}}\\
+Listwise deletion (baseline) & 85.2 & - & - & $-$0.227 & $-$0.228 & $-$0.155 & 0.072\\
+Global mode imputation & 85.1 & $+$3 [$-$1, $+$8] & $-$0.2 & $-$0.223 & $-$0.225 & $-$0.153 & 0.072\\
+A: group-aware imputation & 85.1 & $+$11 [$+$5, $+$17] & $-$1.1 & $-$0.223 & $-$0.215 & $-$0.148 & 0.067\\
+A+J: with jitter & 85.1 & $+$10 [$+$7, $+$14] & $-$0.7 & $-$0.223 & $-$0.222 & $-$0.151 & 0.070\\
+W: IPW only & 78.2 & $+$679 [$+$658, $+$700] & $-$6.2 & $-$0.353 & $-$0.060 & $-$0.132 & $-$0.072\\
+A+W & 77.8 & $+$722 [$+$703, $+$741] & $-$10.7 & $-$0.358 & $-$0.048 & $-$0.129 & $-$0.081\\
+A+J+W & 77.8 & $+$715 [$+$695, $+$735] & $-$7.9 & $-$0.354 & $-$0.056 & $-$0.131 & $-$0.075\\
+\bottomrule
+\end{tabular}}
+\end{table}

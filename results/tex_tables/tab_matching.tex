@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Quality of the propensity-score matching behind PFC (means over the 10 splits of the short-pipeline audits). The balance criterion is an SMD below 0.1 for a covariate between matched groups.}
+\label{tab:matching}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Dataset & Unprivileged test rows & Matched pairs & Largest SMD & Covariates balanced (\%) & Splits fully balanced (\%)\\
+\midrule
+Adult & 663 & 274 & 0.109 & 99 & 30\\
+Bank Marketing & 52 & 43 & 0.342 & 58 & 0\\
+COMPAS & 1221 & 586 & 0.053 & 100 & 100\\
+German Credit & 93 & 68 & 0.256 & 67 & 0\\
+Titanic & 174 & 78 & 0.150 & 75 & 0\\
+\bottomrule
+\end{tabular}}
+\end{table}

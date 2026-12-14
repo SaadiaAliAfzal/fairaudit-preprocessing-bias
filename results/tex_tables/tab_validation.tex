@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{Validation on synthetic data with a planted bias (30 seeds per cell). For each position of the planted stage in the five-stage pipeline (stage 1 and stage 3 precede PCA; stage 5 follows it) the table gives the estimated PF(SPD) of the planted stage and the percentage of seeds in which the planted stage has the strictly largest $|\mathrm{PF}^{\mathrm{SPD}}|$ (PF) or $|\Delta\mathrm{CF}|$ (CF) of all stages. With no planted bias ($\beta=0$) the estimate is exactly 0.000 at every position, and the localisation share has no definition.}
+\label{tab:validation}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Stage 1} & \multicolumn{3}{c}{Stage 3} & \multicolumn{3}{c}{Stage 5}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+$\beta$ & PF(SPD) & PF (\%) & CF (\%) & PF(SPD) & PF (\%) & CF (\%) & PF(SPD) & PF (\%) & CF (\%)\\
+\midrule
+0.1 & $-$0.052 & 100 & 100 & $-$0.052 & 100 & 100 & $-$0.024 & 47 & 57\\
+0.25 & $-$0.128 & 100 & 100 & $-$0.128 & 100 & 100 & $-$0.060 & 47 & 50\\
+0.5 & $-$0.253 & 100 & 100 & $-$0.253 & 100 & 100 & $-$0.110 & 40 & 50\\
+1 & $-$0.445 & 100 & 100 & $-$0.445 & 100 & 100 & $-$0.184 & 43 & 50\\
+\bottomrule
+\end{tabular}}
+\end{table}

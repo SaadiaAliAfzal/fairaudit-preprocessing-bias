@@ -1,0 +1,6 @@
+dataset,unpriv_test,pairs,max_smd,share_bal,all_balanced
+adult,663.0,274.0,0.109,0.989,0.3
+bank,52.0,43.0,0.342,0.579,0.0
+compas,1221.0,585.5,0.053,1.0,1.0
+german,93.0,68.0,0.256,0.667,0.0
+titanic,174.0,78.5,0.15,0.75,0.0

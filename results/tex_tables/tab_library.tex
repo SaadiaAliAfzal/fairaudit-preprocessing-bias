@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{The 51 short pipelines. Stage codes: Label Encoding (LE), One-Hot Encoding (OHE), Standard Scaling (SS), Min-Max Scaling (MMS), SelectKBest (SKB), SVM-based Selection (SVMS), Missing-Value imputation (MV), listwise deletion (DROP), Reweighing (RW), Undersampling (USAMP) and custom Feature Engineering (FE); PCA, RFECV and SMOTE keep their names. The classifier appears in brackets with the abbreviations of Section~\ref{sec:library}.}
+\label{tab:library}
+\begin{tabular}{@{}lp{12.2cm}@{}}
+\toprule
+Dataset & Pipelines (stages in order)\\
+\midrule
+Adult & AC-1: LE+SS (RF); AC-2: OHE+MMS (SVM); AC-3: DROP (GB); AC-4: PCA+SS (KNN); AC-5: LE (HGB); AC-6: SS (DT); AC-7: MV (DT); AC-8: FE (DT); AC-9: SS+FE (DT); AC-10: PCA+SS+FE (DT)\\[3pt]
+Bank Marketing & BB-1: LE (HGB); BB-2: LE+SS (LR); BB-3: SS (DT); BB-4: RW (RF); BB-5: FE (MLP); BB-6: PCA (GB); BB-7: SMOTE (LR); BB-8: USAMP (DT); BB-9: SKB+SS (DT); BB-10: SKB+SS (LR)\\[3pt]
+COMPAS & CR-1: RW (LR); CR-2: SS (DT); CR-3: FE (MLP); CR-4: PCA (RF); CR-5: SMOTE (GB); CR-6: USAMP (KNN); CR-7: LE+SS+FE (SVM); CR-8: SS (NB); CR-9: LE+FE (DT); CR-10: SS+FE (LR)\\[3pt]
+German Credit & GC-1: PCA+SKB (RF); GC-2: SMOTE+SS (HGB); GC-3: PCA (HGB); GC-4: LE+SS (HGB); GC-5: SS (MLP); GC-6: PCA+SS+LE (RF); GC-7: PCA+SKB (LR); GC-8: SVMS+SMOTE (DT); GC-9: SMOTE (DT); GC-10: USAMP (DT)\\[3pt]
+Titanic & TT-1: MV+FE+OHE (HGB); TT-2: MV+FE (RF); TT-3: FE+MV (Bag); TT-4: FE+MV+RFECV (LR); TT-5: FE (GB); TT-6: FE (HGB); TT-7: SS+LE+FE (RF); TT-8: FE (RF); TT-9: RW (SVM); TT-10: SMOTE (DT); TT-11: USAMP (RF)\\[3pt]
+\bottomrule
+\end{tabular}
+\end{table}

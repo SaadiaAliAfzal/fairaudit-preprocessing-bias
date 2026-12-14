@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small
+\caption{The ten short-pipeline stage instances with the largest $|\mathrm{PF}^{\mathrm{SPD}}|$ (Titanic excluded). The table gives PF(SPD) with its 95\,\% interval over 10 seeds; PFC denotes the matched-pair version, CF denotes the counterfactual shift and $\Delta E$ denotes the change in the number of misclassified test rows that the stage causes. A positive PF(SPD) means that the stage moves the positive rate of the unprivileged group up relative to the privileged group.}
+\label{tab:top}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}llllrrr@{}}
+\toprule
+Pipeline & Stage & Classifier & PF(SPD) [95\,\% interval] & PFC & CF shift & $\Delta E$\\
+\midrule
+Bank Marketing BB-7 & SMOTE & LR & 0.242 [0.207, 0.276] & 0.081 & 0.003 & 203\\
+Adult AC-2 & min-max scaling & SVM & $-$0.167 [$-$0.179, $-$0.156] & $-$0.003 & 0.020 & $-$98\\
+Adult AC-4 & PCA & KNN & 0.165 [0.152, 0.178] & 0.008 & $-$0.025 & 184\\
+Adult AC-10 & PCA & DT & 0.146 [0.132, 0.161] & 0.032 & $-$0.018 & 288\\
+Bank Marketing BB-9 & SelectKBest & DT & $-$0.102 [$-$0.125, $-$0.080] & $-$0.106 & $-$0.245 & $-$117\\
+German Credit GC-3 & PCA & HGB & 0.093 [0.046, 0.141] & 0.051 & $-$0.044 & 22\\
+Bank Marketing BB-5 & feature engineering & MLP & 0.089 [$-$0.028, 0.205] & 0.034 & 0.107 & 124\\
+Bank Marketing BB-4 & reweighing & RF & $-$0.083 [$-$0.114, $-$0.053] & $-$0.062 & $-$0.005 & 2\\
+German Credit GC-6 & PCA & RF & 0.076 [0.043, 0.109] & 0.061 & $-$0.053 & 47\\
+German Credit GC-5 & standard scaling & MLP & $-$0.073 [$-$0.110, $-$0.036] & $-$0.055 & 0.058 & $-$26\\
+\bottomrule
+\end{tabular}}
+\end{table}
